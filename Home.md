@@ -1,1 +1,1 @@
-Welcome to the tensorflow_handson wiki!
+[チュートリアル](チュートリアル)
