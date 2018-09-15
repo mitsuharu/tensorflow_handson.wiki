@@ -4,7 +4,7 @@
 
 # 機械学習
 
-1. [機械学習とは](tutorial_ml)
+1. [機械学習とは](ml_beginning)
 
 <!--
 1. [TensorFlowの基礎](tutorial_tf)
